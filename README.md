@@ -1,4 +1,33 @@
-## Hi there 👋
+# AstroRafy — Exploring the Universe of Data
+
+### Business Intelligence · Data Analytics · Data Engineering
+
+I'm a Business Intelligence and Analytics student based in Québec, Canada, passionate about technology, astrophysics and the science behind data.
+
+## Technical Skills
+
+- **Languages:** Python, SQL
+- **Databases:** SQL Server, MongoDB
+- **Data:** Analysis, transformation and visualization
+
+## Currently Learning
+
+- Automated ETL pipelines
+- Data warehouse architecture
+- Business Intelligence
+- Data engineering
+
+## Project Portfolio
+
+| Project | Technologies | Status |
+|---|---|---|
+| Seismic Data Pipeline | Python, API, SQL | Planned |
+| Data Warehouse | SQL, Dimensional Modeling | Planned |
+| BI Dashboard | Power BI, DAX | Planned |
+
+---
+
+*Turning raw data into meaningful discoveries.*
 
 <!--
 **Astrorafy/Astrorafy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
