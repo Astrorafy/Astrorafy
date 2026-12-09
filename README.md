@@ -21,7 +21,7 @@ I'm a Business Intelligence and Analytics student based in Québec, Canada, pass
 
 | Project | Technologies | Status |
 |---|---|---|
-| Seismic Data Pipeline | Python, API, SQL | Planned |
+| [Global Seismic Observatory](https://github.com/Astrorafy/seismic-data-pipeline) | Python, API, SQLite, ETL | Pipeline published — Web application in development |
 | Data Warehouse | SQL, Dimensional Modeling | Planned |
 | BI Dashboard | Power BI, DAX | Planned |
 
