@@ -21,9 +21,10 @@ I'm a Business Intelligence and Analytics student based in Québec, Canada, pass
 
 | Project | Technologies | Status |
 |---|---|---|
-| [Global Seismic Observatory](https://github.com/Astrorafy/seismic-data-pipeline) | Python, API, SQLite, ETL | Pipeline published — Web application in development |
-| Data Warehouse | SQL, Dimensional Modeling | Planned |
-| BI Dashboard | Power BI, DAX | Planned |
+| **Global Seismic Observatory** — [Live Website](https://astrorafy.github.io/seismic-data-pipeline/) · [Source Code](https://github.com/Astrorafy/seismic-data-pipeline) | Python, USGS API, SQLite, ETL, JavaScript, GitHub Actions | 🟢 Published — v1.0.0 |
+| [Freight Intelligence](https://github.com/Astrorafy/freight-intelligence) | Python, FastAPI, SQLite, Shapely, JavaScript, Leaflet | 🟡 Pre-release — v1.0 pending |
+| Data Warehouse | SQL, Dimensional Modeling | ⚪ Planned |
+| BI Dashboard | Power BI, DAX | ⚪ Planned |
 
 ---
 
