@@ -6,7 +6,7 @@ I'm a Business Intelligence and Analytics student based in Québec, Canada, pass
 
 ## Technical Skills
 
-- **Languages:** Python, SQL
+- **Languages:** Python, SQL, JavaScript
 - **Databases:** SQL Server, MongoDB
 - **Data:** Analysis, transformation and visualization
 
